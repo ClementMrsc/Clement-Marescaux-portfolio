@@ -4,145 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Portfolio de Clément Marescaux, étudiant en BTS SIO SISR. Réalisations en formation, en stage et en alternance, compétences E5 et veille.">
-  <meta name="theme-color" content="#f5f7fb">
+  <meta name="theme-color" content="#0a0d14">
   <title>Clément Marescaux | Portfolio BTS SIO SISR</title>
-  <style>
-    :root {
-      color-scheme: light;
-      --paper: #f5f7fb;
-      --white: #fff;
-      --ink: #152038;
-      --muted: #465570;
-      --line: #d7dfea;
-      --blue: #2247b4;
-      --blue-dark: #19378f;
-      --dark: #131f40;
-      --radius: 1.15rem;
-      --width: 74rem;
-      font-family: "Segoe UI", system-ui, sans-serif;
-    }
-
-    *, *::before, *::after { box-sizing: border-box; }
-    body { margin: 0; background: var(--paper); color: var(--ink); line-height: 1.58; }
-    h1, h2, h3, p, figure, dl, dd { margin: 0; }
-    h1, h2, h3 { line-height: 1.08; letter-spacing: -.045em; overflow-wrap: anywhere; }
-    a { color: inherit; text-underline-offset: .21em; }
-    a:focus-visible, summary:focus-visible { outline: 3px solid #4266dc; outline-offset: 4px; }
-    [id] { scroll-margin-top: 1.25rem; }
-    .wrap { width: min(var(--width), calc(100% - 3.5rem)); margin-inline: auto; }
-    .skip { position: absolute; z-index: 3; left: 1rem; top: .65rem; padding: .6rem 1rem; background: var(--white); transform: translateY(-180%); }
-    .skip:focus { transform: none; }
-    .top { border-bottom: 1px solid var(--line); background: var(--white); }
-    .navigation { display: flex; align-items: center; justify-content: space-between; gap: .75rem 1.5rem; min-height: 4.65rem; padding-block: .9rem; }
-    .wordmark { display: inline-flex; align-items: center; gap: .65rem; font-weight: 760; text-decoration: none; }
-    .monogram { display: grid; width: 2rem; height: 2rem; place-items: center; border-radius: .55rem; background: #e9efff; color: var(--blue-dark); font-size: .79rem; letter-spacing: -.025em; }
-    .navigation nav, .foot nav { display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; }
-    nav a { min-height: 1.6rem; color: var(--muted); font-size: .93rem; font-weight: 650; text-decoration: none; }
-    nav a:hover { color: var(--blue-dark); text-decoration: underline; }
-
-    .front { position: relative; overflow: hidden; border-bottom: 1px solid var(--line); background: linear-gradient(125deg, #fcfdff 24%, #edf2ff 100%); }
-    .hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .87fr); gap: clamp(2.2rem, 6vw, 6.5rem); align-items: center; padding-block: clamp(3.2rem, 8vw, 6.5rem); }
-    .eyebrow, .context { font-size: .83rem; font-weight: 760; letter-spacing: .095em; text-transform: uppercase; }
-    .hero .eyebrow { color: var(--blue-dark); }
-    .hero h1 { margin-top: .75rem; font-size: clamp(3.55rem, 7.5vw, 7.15rem); line-height: .91; letter-spacing: -.085em; }
-    .hero h1 span { display: block; color: var(--blue); }
-    .intro { max-width: 33rem; margin-top: 1.48rem; color: var(--muted); font-size: clamp(1.05rem, 1.6vw, 1.22rem); }
-    .actions { display: flex; align-items: center; flex-wrap: wrap; gap: .8rem 1.2rem; margin-top: 1.65rem; }
-    .primary { display: inline-flex; align-items: center; min-height: 2.95rem; padding: .55rem 1rem; border-radius: .55rem; background: var(--blue); color: white; font-weight: 700; text-decoration: none; }
-    .primary:hover { background: var(--blue-dark); }
-    .text-link { color: var(--blue-dark); font-weight: 700; }
-    .text-link:hover { text-decoration-thickness: .13em; }
-
-    .network { overflow: hidden; padding: clamp(1rem, 3.5vw, 2rem); border: 1px solid #405685; border-radius: 1.35rem; background:
-      radial-gradient(ellipse at 53% 38%, #384e83 0, transparent 70%),
-      linear-gradient(90deg, #30436a 1px, transparent 1px),
-      linear-gradient(#30436a 1px, transparent 1px), var(--dark);
-      background-size: auto, 1.1rem 1.1rem, 1.1rem 1.1rem, auto;
-      color: #f7f9ff; box-shadow: 0 1.25rem 3rem #19294c27;
-    }
-    .network figcaption { margin-top: .65rem; color: #d1ddfa; font-size: .87rem; text-align: center; }
-    .topology { position: relative; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.8rem .7rem; max-width: 24rem; margin: .2rem auto 0; isolation: isolate; }
-    .topology::before, .topology::after { content: ""; z-index: -1; position: absolute; }
-    .topology::before { top: 4rem; left: 50%; width: 1px; height: 2.1rem; background: #8daafa; }
-    .topology::after { top: 6rem; bottom: 4.5rem; left: 25%; right: 25%; border: solid #8daafa; border-width: 1px 1px 0; border-radius: .5rem .5rem 0 0; }
-    .equipment { display: grid; place-items: center; align-content: center; gap: .55rem; min-height: 4.75rem; padding: .7rem .2rem; border: 1px solid #5470a7; border-radius: .7rem; background: #1d2c53; color: #e9efff; font-size: .87rem; font-weight: 650; text-align: center; line-height: 1.25; }
-    .equipment svg { width: 1.55rem; height: 1.55rem; color: #9ab7ff; }
-    .equipment.core { grid-column: span 2; justify-self: center; width: min(100%, 10rem); border-color: #9ab7ff; background: #294275; }
-
-    .section { padding-block: clamp(2.7rem, 6.5vw, 4.7rem); }
-    .section-head { margin-bottom: 1.5rem; }
-    .section-head h2, .panel h2 { font-size: clamp(2rem, 4.5vw, 3.35rem); }
-    .section-head p, .panel > p { max-width: 43rem; margin-top: .6rem; color: var(--muted); }
-    .projects { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; align-items: start; }
-    .project { --tone: #2247b4; --tint: #e9efff; display: flex; flex-direction: column; min-width: 0; min-height: 100%; padding: 1.2rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--white); }
-    .project.stage { --tone: #6d4414; --tint: #fff0dc; }
-    .project.work { --tone: #1c604e; --tint: #e6f4ee; }
-    .project:target { border-color: var(--tone); box-shadow: 0 0 0 3px var(--tint); }
-    .project-top { display: flex; align-items: center; gap: .7rem; margin-bottom: .95rem; color: var(--tone); }
-    .glyph { display: grid; width: 2.6rem; height: 2.6rem; place-items: center; flex: 0 0 auto; border-radius: .62rem; background: var(--tint); }
-    .glyph svg { width: 1.35rem; height: 1.35rem; }
-    .project h3 { font-size: clamp(1.42rem, 2.4vw, 1.9rem); }
-    .project h3 + p { flex: 1; margin-top: .65rem; color: var(--muted); }
-    .project details { margin-top: 1.15rem; padding-top: .8rem; border-top: 1px solid var(--line); }
-    .project .skill-link { width: fit-content; margin-top: 1.15rem; padding-top: .8rem; color: var(--tone); font-weight: 730; }
-    summary { width: fit-content; color: var(--tone); font-weight: 730; cursor: pointer; }
-    summary:hover { text-decoration: underline; }
-    .facts { margin-top: .75rem; }
-    .facts dt { margin-top: .8rem; font-weight: 740; }
-    .facts dd { margin-top: .15rem; color: var(--muted); }
-    .facts + p { margin-top: .85rem; }
-    .facts + p a { color: var(--tone); font-weight: 650; }
-
-    .competencies { background: var(--white); border-block: 1px solid var(--line); }
-    .matrix { width: 100%; border: 1px solid var(--line); border-spacing: 0; border-radius: .85rem; text-align: left; }
-    .matrix caption { padding-bottom: .75rem; text-align: left; color: var(--muted); font-size: .93rem; }
-    .matrix th, .matrix td { padding: .85rem 1rem; vertical-align: top; }
-    .matrix thead th { background: #eaf0fd; font-size: .91rem; }
-    .matrix thead th:first-child { border-top-left-radius: .82rem; }
-    .matrix thead th:last-child { border-top-right-radius: .82rem; }
-    .matrix tbody tr > * { border-top: 1px solid var(--line); }
-    .matrix tbody td { color: var(--muted); }
-    .matrix tr:target > * { background: #edf2ff; }
-    .matrix a { color: var(--blue-dark); }
-    .matrix tbody th { width: 25%; }
-    .matrix tbody td:last-child { width: 40%; }
-
-    .following { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
-    .panel { padding: clamp(1.2rem, 4vw, 2.1rem); border: 1px solid var(--line); border-radius: var(--radius); background: var(--white); }
-    .panel:last-child { border-color: #ccd9f4; background: #edf2ff; }
-    .panel h2 { font-size: clamp(1.85rem, 3.75vw, 2.7rem); }
-    .panel .eyebrow { margin-bottom: .5rem; color: var(--blue-dark); }
-    .method { display: grid; grid-template-columns: max-content 1fr; gap: .35rem .7rem; margin-top: 1.1rem; }
-    .method dt { font-weight: 740; }
-    .method dd { color: var(--muted); }
-    .method a { color: var(--blue-dark); }
-
-    .foot { color: var(--muted); border-top: 1px solid var(--line); background: var(--white); }
-    .foot .wrap { display: flex; align-items: center; justify-content: space-between; gap: .6rem 1.5rem; flex-wrap: wrap; padding-block: 1.15rem; }
-    .foot p { font-size: .92rem; }
-
-    @media (max-width: 56rem) {
-      .navigation { flex-wrap: wrap; }
-      .hero { grid-template-columns: 1fr 1fr; gap: 1.5rem; }
-      .projects { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    }
-
-    @media (max-width: 40rem) {
-      .wrap { width: calc(100% - 2rem); }
-      .hero, .projects, .following { grid-template-columns: 1fr; }
-      .hero h1 { font-size: clamp(3.2rem, 12vw, 4.8rem); }
-      .network { width: min(100%, 26rem); }
-      .navigation nav { width: 100%; gap: .35rem .9rem; }
-      .matrix, .matrix tbody, .matrix tr, .matrix th, .matrix td { display: block; }
-      .matrix thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-      .matrix caption { display: block; padding: .75rem .85rem 0; }
-      .matrix tbody th, .matrix tbody td:last-child { width: auto; }
-      .matrix th, .matrix td { padding: .3rem .85rem; }
-      .matrix tbody tr { padding-block: .65rem; border-top: 1px solid var(--line); }
-      .matrix tbody tr:first-child, .matrix tbody tr > * { border: 0; }
-      .matrix td::before { content: attr(data-label); display: block; color: var(--ink); font-size: .84rem; font-weight: 740; }
-    }
-  </style>
+  <link rel="stylesheet" href="portfolio.css">
+  <script src="portfolio.js" defer></script>
 </head>
 <body id="accueil">
   <a class="skip" href="#contenu">Aller au contenu</a>
@@ -171,22 +36,8 @@
           </div>
         </div>
 
-        <figure class="network">
-          <div class="topology" role="img" aria-label="Un poste de travail et un NAS sont reliés au même réseau local.">
-            <div class="equipment core" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="2.5" y="7.5" width="19" height="9" rx="2"/><path d="M6 12h1m3 0h1m3 0h1m3 0h.1"/></svg>
-              Réseau local
-            </div>
-            <div class="equipment" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M12 17v4m-4 0h8"/></svg>
-              Poste de travail
-            </div>
-            <div class="equipment" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8.5 8h4m-4 4h4m-4 4h4m3-8h.1m-.1 4h.1m-.1 4h.1"/></svg>
-              NAS
-            </div>
-          </div>
-          <figcaption>Schéma de principe d’un réseau de stockage local</figcaption>
+        <figure class="hero-visual" aria-hidden="true">
+          <img src="infrastructure.webp" width="1200" height="800" alt="" decoding="async" fetchpriority="high">
         </figure>
       </div>
     </section>
@@ -196,8 +47,16 @@
         <h2 id="titre-realisations">Réalisations</h2>
         <p>Un TP en formation, une intervention en stage et mes missions en alternance.</p>
       </div>
-      <div class="projects">
-        <article class="project" id="nas" aria-labelledby="titre-nas">
+      <fieldset class="project-filters" id="filtres-realisations" hidden>
+        <legend class="sr-only">Filtrer les réalisations par contexte</legend>
+        <button type="button" data-filter="all" aria-pressed="true" aria-controls="liste-realisations">Toutes</button>
+        <button type="button" data-filter="formation" aria-pressed="false" aria-controls="liste-realisations">Formation</button>
+        <button type="button" data-filter="stage" aria-pressed="false" aria-controls="liste-realisations">Stage</button>
+        <button type="button" data-filter="alternance" aria-pressed="false" aria-controls="liste-realisations">Alternance</button>
+      </fieldset>
+      <p class="sr-only" id="resultats-realisations" role="status"></p>
+      <div class="projects" id="liste-realisations">
+        <article class="project" id="nas" data-project="formation" aria-labelledby="titre-nas">
           <div class="project-top">
             <span class="glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8.5 8h4m-4 4h4m-4 4h4m3-8h.1m-.1 4h.1m-.1 4h.1"/></svg></span>
             <p class="context">Formation · TP SISR</p>
@@ -219,7 +78,7 @@
           </details>
         </article>
 
-        <article class="project stage" id="stage" aria-labelledby="titre-stage">
+        <article class="project stage" id="stage" data-project="stage" aria-labelledby="titre-stage">
           <div class="project-top">
             <span class="glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M12 17v4m-4 0h8m-8-10h8m-4-4v8"/></svg></span>
             <p class="context">Stage · Juin 2025</p>
@@ -241,7 +100,7 @@
           </details>
         </article>
 
-        <article class="project work" id="alternance" aria-labelledby="titre-alternance">
+        <article class="project work" id="alternance" data-project="alternance" aria-labelledby="titre-alternance">
           <div class="project-top">
             <span class="glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13v-2a8 8 0 0 1 16 0v5a4 4 0 0 1-4 4h-3"/><rect x="3" y="11" width="5" height="7" rx="2"/><rect x="16" y="11" width="5" height="7" rx="2"/></svg></span>
             <p class="context">Alternance · En cours</p>
@@ -325,15 +184,5 @@
     </div>
   </footer>
 
-  <script>
-    function openLinkedProject() {
-      const target = document.getElementById(location.hash.slice(1));
-      const details = target?.matches(".project") && target.querySelector("details");
-      if (details) details.open = true;
-    }
-
-    window.addEventListener("hashchange", openLinkedProject);
-    openLinkedProject();
-  </script>
 </body>
 </html>

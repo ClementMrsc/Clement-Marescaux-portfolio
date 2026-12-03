@@ -12,4 +12,4 @@ Le portfolio relie ces expériences aux compétences de l’épreuve E5. Il pré
 
 ## Consulter le site
 
-La page principale est index.html. Elle peut s’ouvrir directement dans un navigateur. Les styles et les interactions sont intégrés dans le fichier, sans dépendance ni compilation.
+La page principale est index.html. Elle peut s’ouvrir directement dans un navigateur. Le site utilise des fichiers HTML, CSS et JavaScript, sans dépendance ni compilation. Les filtres permettent de retrouver les réalisations en formation, en stage ou en alternance.
